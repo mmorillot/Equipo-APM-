@@ -12,4 +12,5 @@ Mi responsabilidad fue desarrollar la parte correspondiente a ABB y la celda rob
 ## Maria Fernanda Morillo Tovar
 Mi responsabilidad fue integrar el trabajo de todos mis compañeros, estructurar la arquitectura de información de la planta mediante ISA-95 e ISA-88, definiendo el flujo de recetas, órdenes y datos. También me encargué de organizar el repositorio de GitHub y preparar la presentación para el video. Esta experiencia me permitió fortalecer mis habilidades de comunicación técnica, trabajo en equipo, organización y comunicación asertiva para justificar las decisiones tomadas. Como aprendizaje, comprendí que integrar diferentes áreas requiere coordinación y compromiso para lograr que todo funcione como una sola solución.
 ## Juan Felipe Salamanca Lancheros
+
 Mi aporte estuvo enfocado en la parte financiera del proyecto, realizando el análisis de costos, presupuesto y viabilidad económica. Aprendí que no basta con desarrollar una buena solución tecnológica, también es necesario evaluar si es rentable y sostenible. Esta experiencia me permitió relacionar la ingeniería con la toma de decisiones económicas.
