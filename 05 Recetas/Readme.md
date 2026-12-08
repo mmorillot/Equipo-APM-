@@ -1,6 +1,7 @@
 # Diagramas de proceso: queso siete cueros y quesadillo
 
 Este repositorio presenta los diagramas de operaciones de proceso de dos quesos colombianos de pasta hilada: el **queso siete cueros** y el **quesadillo**. Ambos pertenecen a la familia del **queso de mano**.
+
 Diagrama de procesos
 
 [Ver documento de Google Drive](https://drive.google.com/file/d/1ijKu5bXiUPTvGf2lqdfQmy3xnvDPBhAJ/view?usp=sharing)
