@@ -6,6 +6,11 @@ Diagrama de procesos
 
 [Ver documento de Google Drive](https://drive.google.com/file/d/1ijKu5bXiUPTvGf2lqdfQmy3xnvDPBhAJ/view?usp=sharing)
 
+Comparativo de procesos 
+
+
+[Ver comparativo en hoja de cálculo en Google Sheets](https://docs.google.com/spreadsheets/d/1DrXIWu-ROUr-ZE5k_CY4KMMeU7Vh3TO-/edit?usp=sharing&ouid=104043097394953211207&rtpof=true&sd=true)
+
 ## La familia del queso de mano
 
 El queso de mano es un queso fresco, ácido y sin madurar, de pasta hilada, elaborado con leche de vaca. Recibe nombres distintos según la región donde se hace: siete cueros en Cumaral (Meta), quesadillo en Tunja (Boyacá), garita en Norte de Santander y charaleño en Charalá (Santander).
