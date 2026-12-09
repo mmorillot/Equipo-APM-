@@ -63,7 +63,7 @@ Después del moldeo, los productos ingresan a una etapa de almacenamiento en con
 
 Una vez construido el modelo de la línea de producción, se ejecutó la simulación durante un periodo equivalente a una semana laboral, considerando cinco días productivos y un turno de trabajo por día. A partir de esta ejecución se obtuvieron los registros de funcionamiento de cada máquina y proceso, incluyendo sus tiempos de operación, espera, bloqueo, fallas y demás estados.
 
-<img width="8000" height="350" alt="image" src="https://github.com/user-attachments/assets/39e22824-5be4-4744-806d-9bfd3863cadb" />
+<img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/39e22824-5be4-4744-806d-9bfd3863cadb" />
 
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/27e46652-d2ff-45d5-807f-b3edced57d6b" />
