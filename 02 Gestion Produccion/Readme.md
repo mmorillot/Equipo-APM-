@@ -138,7 +138,7 @@ Con el propósito de analizar el comportamiento de la línea de producción de q
 
 <div align="center">
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/2c6d0598-4b3f-4468-872d-1519a3a0ea40" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2c6d0598-4b3f-4468-872d-1519a3a0ea40" />
 
 </div>
 
@@ -150,7 +150,7 @@ El análisis de este estado permite identificar las principales restricciones de
 
 <div align="center">
   
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/e83bdc10-36df-4d36-9c43-ba6f71590ccc" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/e83bdc10-36df-4d36-9c43-ba6f71590ccc" />
 
 </div>
 
