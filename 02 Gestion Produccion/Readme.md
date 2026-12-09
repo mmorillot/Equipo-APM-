@@ -111,6 +111,7 @@ A continuación, se presenta el nuevo esquema del proceso productivo y los resul
 Con las modificaciones incorporadas al modelo de simulación, se realizó una nueva evaluación del desempeño de la línea de producción. Los resultados muestran mejoras en los principales indicadores, especialmente en la disponibilidad, el rendimiento y la calidad. A continuación, se presentan los KPI obtenidos para el escenario automatizado, que permiten comparar su comportamiento frente al proceso inicial.
 
 <div align="center">
+  
 | Indicador                     | Proceso automatizado |
 |-------------------------------|---------------------:|
 | Disponibilidad                | 60,7%                |
