@@ -19,7 +19,7 @@ La parte más complicada fue el proceso iterativo para definir qué elementos se
 
 Como autoevaluación, considero que logré estructurar una base financiera coherente, aunque reconozco que contar con un poco más de experiencia me habría permitido hacer mejores estimaciones desde el inicio y reducir el tiempo invertido en ajustes. A nivel profesional, veo una gran oportunidad de mejora en profundizar mis conocimientos en ingeniería de costos y ganar mayor práctica en cotizaciones reales; en lo personal, quiero seguir fortaleciendo la toma de decisiones bajo incertidumbre y mi capacidad para mediar entre las ambiciones técnicas del equipo y las restricciones presupuestales.
 
-###Reflexion sobre IA
+### Reflexion sobre el uso de IA
 El uso de inteligencia artificial resultó ser una herramienta muy valiosa durante el proyecto, ya que ayudó a mejorar considerablemente los tiempos de elaboración y estructuración del trabajo. Sin embargo, también quedó claro que no es buena idea dejarla a cargo de la revisión de las cuentas ni de la validación financiera.
 
 A pesar de su rapidez, suele pasar por alto detalles fundamentales del contexto real, como la carga tributaria o los costos indirectos asociados a cada uno de los elementos del presupuesto. Por ello, el principal aprendizaje fue utilizarla como un apoyo para ganar eficiencia, pero manteniendo siempre el criterio humano y una verificación rigurosa para asegurar la exactitud de las cifras.
