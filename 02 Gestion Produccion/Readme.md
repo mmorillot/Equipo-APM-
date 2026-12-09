@@ -64,6 +64,9 @@ Después del moldeo, los productos ingresan a una etapa de almacenamiento en con
 
 ### Modelo de la línea de producción
 
+
+
+
 Una vez construido el modelo de la línea de producción, se ejecutó la simulación durante un periodo equivalente a una semana laboral, considerando cinco días productivos y un turno de trabajo por día. A partir de esta ejecución se obtuvieron los registros de funcionamiento de cada máquina y proceso, incluyendo sus tiempos de operación, espera, bloqueo, fallas y demás estados.
 
 <div align="center">
@@ -124,3 +127,34 @@ Con las modificaciones incorporadas al modelo de simulación, se realizó una nu
 | Throughput                    | 3000                 |
 
 </div>
+
+
+
+## Análisis del flujo de valor (VSM)
+
+Con el propósito de analizar el comportamiento de la línea de producción de quesos e identificar oportunidades de mejora, se elaboró un mapa de flujo de valor (VSM) para representar las operaciones, los tiempos asociados a cada etapa y el flujo de materiales a lo largo del proceso. Se plantearon dos escenarios: el primero corresponde al estado actual de la planta, sin automatización, y el segundo representa el estado posterior a la incorporación de las mejoras propuestas en el modelo de simulación.
+
+### VSM del estado actual
+
+<div align="center">
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2c6d0598-4b3f-4468-872d-1519a3a0ea40" />
+
+</div>
+
+El primer mapa permite visualizar la secuencia de operaciones de la línea de producción en sus condiciones iniciales, desde la recepción de la leche hasta la inspección y despacho del producto terminado. En este escenario se identifican las etapas que presentan mayores tiempos de procesamiento, así como las restricciones de capacidad, las pérdidas de disponibilidad y las acumulaciones de producto entre operaciones.
+
+El análisis de este estado permite identificar las principales restricciones de la línea de producción. Entre ellas, se destaca la etapa de pesaje y moldeo, que presenta una elevada ocupación y limitaciones en su capacidad de procesamiento, generando acumulaciones de producto y afectando la continuidad del flujo. Este hallazgo permite establecer los puntos críticos del proceso y sirven como base para plantear las mejoras orientadas a incrementar la capacidad y el desempeño general de la línea.
+
+### VSM del escenario automatizado
+
+<div align="center">
+  
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e83bdc10-36df-4d36-9c43-ba6f71590ccc" />
+
+</div>
+
+El segundo mapa representa el flujo de valor después de incorporar las mejoras propuestas en el proceso productivo. En este escenario se consideran las modificaciones realizadas en el modelo de simulación, orientadas a reducir las restricciones identificadas, mejorar la continuidad del flujo de materiales y disminuir las pérdidas asociadas a las operaciones.
+
+Al comparar ambos escenarios se observa una mejora en los indicadores de desempeño de la línea. La disponibilidad aumenta del 55,7 % al 60,7 %, el rendimiento pasa del 95 % al 98 % y la calidad mejora del 96 % al 98 %. Como resultado, el OEE aumenta del 50,8 % al 58,3 %. Asimismo, la producción obtenida pasa de 2.805 a 3.000 unidades y el tiempo de ciclo equivalente disminuye de 9,24 a 8,82.
+
