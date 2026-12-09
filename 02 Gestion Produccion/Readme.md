@@ -63,11 +63,27 @@ Después del moldeo, los productos ingresan a una etapa de almacenamiento en con
 
 Una vez construido el modelo de la línea de producción, se ejecutó la simulación durante un periodo equivalente a una semana laboral, considerando cinco días productivos y un turno de trabajo por día. A partir de esta ejecución se obtuvieron los registros de funcionamiento de cada máquina y proceso, incluyendo sus tiempos de operación, espera, bloqueo, fallas y demás estados.
 
-<img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/39e22824-5be4-4744-806d-9bfd3863cadb" />
+<div align="center">
 
+<img width="800" alt="Modelo de la línea de producción" src="https://github.com/user-attachments/assets/39e22824-5be4-4744-806d-9bfd3863cadb" />
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/27e46652-d2ff-45d5-807f-b3edced57d6b" />
+<img width="800" alt="Resultados de la simulación" src="https://github.com/user-attachments/assets/27e46652-d2ff-45d5-807f-b3edced57d6b" />
+
+</div>
 
 En los resultados se identifican dos puntos de restricción importantes en el flujo de producción. El primero se encuentra en las etapas iniciales del proceso, donde se presentan bloqueos asociados a la disponibilidad del pasteurizador y de la caldera que suministra la energía térmica necesaria para su funcionamiento. Esta situación afecta el flujo de materiales hacia las operaciones posteriores.
 
 El segundo punto se encuentra en la etapa de pesaje y moldeo. La elevada ocupación de esta estación, junto con los bloqueos registrados en la hiladora, evidencia una restricción en esta parte de la línea. Esto sugiere que la capacidad de procesamiento de pesaje y moldeo puede resultar insuficiente frente al flujo de unidades que recibe de las operaciones anteriores, generando acumulaciones y afectando la continuidad del proceso.
+
+
+Además de los resultados obtenidos mediante la simulación, se consolidaron los principales indicadores de desempeño (KPI) del proceso actual, tomando como referencia el escenario sin automatización. Estos indicadores permiten evaluar el comportamiento general de la línea de producción y sirven como punto de partida para comparar los resultados de las mejoras propuestas.
+
+| Indicador                     | No automatizado |
+|-------------------------------|----------------:|
+| Disponibilidad                | 55,7%           |
+| Rendimiento                   | 95,0%           |
+| Calidad                       | 96,0%           |
+| OEE                           | 50,8%           |
+| Tiempo de ciclo equivalente   | 9,24            |
+| Ciclo ideal                   | 7,83            |
+| Throughput                    | 2805            |
