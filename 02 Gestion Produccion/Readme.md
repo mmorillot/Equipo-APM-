@@ -78,6 +78,8 @@ El segundo punto se encuentra en la etapa de pesaje y moldeo. La elevada ocupaci
 
 Además de los resultados obtenidos mediante la simulación, se consolidaron los principales indicadores de desempeño (KPI) del proceso actual, tomando como referencia el escenario sin automatización. Estos indicadores permiten evaluar el comportamiento general de la línea de producción y sirven como punto de partida para comparar los resultados de las mejoras propuestas.
 
+<div align="center">
+
 | Indicador                     | No automatizado |
 |-------------------------------|----------------:|
 | Disponibilidad                | 55,7%           |
@@ -87,3 +89,5 @@ Además de los resultados obtenidos mediante la simulación, se consolidaron los
 | Tiempo de ciclo equivalente   | 9,24            |
 | Ciclo ideal                   | 7,83            |
 | Throughput                    | 2805            |
+
+</div>
