@@ -39,6 +39,7 @@ Una vez obtenido el cuajo, el proceso continúa de acuerdo con las característi
 
 Después del moldeo, los productos ingresan a una etapa de almacenamiento en condiciones de temperatura controlada, durante el tiempo necesario para que adquieran la consistencia y forma deseadas. Una vez finalizado este periodo, se retiran de los moldes y pasan a las etapas de empaque y encanastillado para su despacho al proveedor final. Finalmente, se realiza una verificación de la calidad del producto terminado.
 
+<div align="center">
 | Proceso                   | Tiempo de procesamiento [min] | Disponibilidad [%] |
 |---------------------------|------------------------------:|-------------------:|
 | Recepción                 | 30                            | 98,54              |
@@ -58,6 +59,7 @@ Después del moldeo, los productos ingresan a una etapa de almacenamiento en con
 | Inspección final          | 10                            | 98,54              |
 | Encanastillado            | 20                            | 99,00              |
 
+</div>
 
 ### Modelo de la línea de producción
 
@@ -104,4 +106,19 @@ A continuación, se presenta el nuevo esquema del proceso productivo y los resul
 
 <div align="center">
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/232de3a2-bdb0-43dc-83b6-cb59ea6c757d" />
+</div>
+
+Con las modificaciones incorporadas al modelo de simulación, se realizó una nueva evaluación del desempeño de la línea de producción. Los resultados muestran mejoras en los principales indicadores, especialmente en la disponibilidad, el rendimiento y la calidad. A continuación, se presentan los KPI obtenidos para el escenario automatizado, que permiten comparar su comportamiento frente al proceso inicial.
+
+<div align="center">
+| Indicador                     | Proceso automatizado |
+|-------------------------------|---------------------:|
+| Disponibilidad                | 60,7%                |
+| Rendimiento                   | 98,0%                |
+| Calidad                       | 98,0%                |
+| OEE                           | 58,3%                |
+| Tiempo de ciclo equivalente   | 8,82                 |
+| Ciclo ideal                   | 6,92                 |
+| Throughput                    | 3000                 |
+
 </div>
