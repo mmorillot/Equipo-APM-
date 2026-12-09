@@ -40,6 +40,7 @@ Una vez obtenido el cuajo, el proceso continúa de acuerdo con las característi
 Después del moldeo, los productos ingresan a una etapa de almacenamiento en condiciones de temperatura controlada, durante el tiempo necesario para que adquieran la consistencia y forma deseadas. Una vez finalizado este periodo, se retiran de los moldes y pasan a las etapas de empaque y encanastillado para su despacho al proveedor final. Finalmente, se realiza una verificación de la calidad del producto terminado.
 
 <div align="center">
+  
 | Proceso                   | Tiempo de procesamiento [min] | Disponibilidad [%] |
 |---------------------------|------------------------------:|-------------------:|
 | Recepción                 | 30                            | 98,54              |
