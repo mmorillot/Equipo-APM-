@@ -5,6 +5,12 @@ Durante el desarrollo del proyecto estuve a cargo de la definición de la Estruc
 
 Asimismo, identifiqué la importancia de llevar un seguimiento continuo de las actividades, estableciendo compromisos claros, programando tareas de forma periódica y verificando su cumplimiento en las fechas acordadas. De cara a las próximas etapas del proyecto, será clave fortalecer la comunicación del grupo, mantener una coordinación permanente y apoyarnos mutuamente como equipo de trabajo para alcanzar los objetivos propuestos.
 
+Durante el desarrollo del proyecto pude fortalecer mis conocimientos sobre la evaluación de procesos productivos, especialmente en lo relacionado con el análisis mediante herramientas de simulación. Para su implementación busqué que el modelo representara lo mejor posible las condiciones descritas en el informe base. Considero que, aunque todavía tiene aspectos por mejorar, el resultado es una buena base para analizar indicadores y obtener una aproximación al comportamiento de una planta real.
+
+Una de las principales dificultades fue encontrar vacíos en la definición de algunas características del proceso, lo que generó dudas y complicó ciertos aspectos de la implementación.
+
+Por otra parte, considero que debo trabajar en el desarrollo de mis habilidades blandas, especialmente en la comunicación y la interacción con mis compañeros. También quisiera fortalecer mi capacidad de liderazgo y tener mayor iniciativa al momento de tomar decisiones que contribuyan al desarrollo de los proyectos.
+
 ## Miguel Angel Ortiz Mejia 
 Me encargué de la parte de Siemens NX y del desarrollo del gemelo digital. Este trabajo me permitió comprender cómo se pueden representar y simular procesos industriales en un entorno virtual. También aprendí sobre la importancia de conectar la simulación con los sistemas de control. Considero que fue una experiencia que fortaleció mis conocimientos y me acercó más a la industria
 ## David Santiago Pirateque Suarez 
