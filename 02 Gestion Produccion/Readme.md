@@ -63,10 +63,10 @@ Después del moldeo, los productos ingresan a una etapa de almacenamiento en con
 
 Una vez construido el modelo de la línea de producción, se ejecutó la simulación durante un periodo equivalente a una semana laboral, considerando cinco días productivos y un turno de trabajo por día. A partir de esta ejecución se obtuvieron los registros de funcionamiento de cada máquina y proceso, incluyendo sus tiempos de operación, espera, bloqueo, fallas y demás estados.
 
-<img width="1000" height="611" alt="image" src="https://github.com/user-attachments/assets/39e22824-5be4-4744-806d-9bfd3863cadb" />
+<img width="8000" height="350" alt="image" src="https://github.com/user-attachments/assets/39e22824-5be4-4744-806d-9bfd3863cadb" />
 
 
-<img width="1000" height="983" alt="image" src="https://github.com/user-attachments/assets/27e46652-d2ff-45d5-807f-b3edced57d6b" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/27e46652-d2ff-45d5-807f-b3edced57d6b" />
 
 En los resultados se identifican dos puntos de restricción importantes en el flujo de producción. El primero se encuentra en las etapas iniciales del proceso, donde se presentan bloqueos asociados a la disponibilidad del pasteurizador y de la caldera que suministra la energía térmica necesaria para su funcionamiento. Esta situación afecta el flujo de materiales hacia las operaciones posteriores.
 
