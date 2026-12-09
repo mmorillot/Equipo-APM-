@@ -5,7 +5,7 @@
 
 ---
 
-## 🎯 Objetivo del Módulo
+## Objetivo del Módulo
 Este documento consolida el análisis operativo de la línea de quesos frescos. A través de la simulación de eventos discretos (Siemens Tecnomatix Plant Simulation), evaluamos el desempeño actual del sistema productivo, identificamos restricciones (cuellos de botella) y cuantificamos el impacto técnico-económico de nuestra propuesta de Transformación Digital Industrial.
 
 ---
