@@ -91,3 +91,17 @@ Además de los resultados obtenidos mediante la simulación, se consolidaron los
 | Throughput                    | 2805            |
 
 </div>
+
+
+### Modelo de la línea de producción post-automatización
+
+Luego de implementar las mejoras propuestas en el proceso, se logró aumentar la disponibilidad de la línea mediante la reducción de las esperas asociadas a las restricciones de capacidad identificadas. Asimismo, se buscó mejorar el rendimiento mediante la incorporación de maquinaria que permita reducir la dependencia de tareas manuales, las cuales pueden generar pérdidas de rendimiento y variaciones en el proceso.
+
+Una de las principales modificaciones se realizó en la etapa de pesaje y moldeo, mediante la incorporación de maquinaria que favorece la continuidad de la producción. Adicionalmente, se contempla el uso de una chequeadora para verificar el peso de los productos y reducir las pérdidas ocasionadas por sobrepesos, contribuyendo también a mantener una mayor uniformidad en el producto terminado.
+
+A continuación, se presenta el nuevo esquema del proceso productivo y los resultados obtenidos después de implementar las mejoras en el modelo de simulación de Tecnomatix Plant Simulation.
+
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/232de3a2-bdb0-43dc-83b6-cb59ea6c757d" />
+</div>
