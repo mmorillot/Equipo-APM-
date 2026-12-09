@@ -101,7 +101,15 @@ Además de los resultados obtenidos mediante la simulación, se consolidaron los
 
 ### Modelo de la línea de producción post-automatización
 
+<div align="center">
+
+<img width="800"  alt="image" src="https://github.com/user-attachments/assets/99b770b4-5f06-4275-aab6-b659f9445f06" />
+
+</div>
+
 Luego de implementar las mejoras propuestas en el proceso, se logró aumentar la disponibilidad de la línea mediante la reducción de las esperas asociadas a las restricciones de capacidad identificadas. Asimismo, se buscó mejorar el rendimiento mediante la incorporación de maquinaria que permita reducir la dependencia de tareas manuales, las cuales pueden generar pérdidas de rendimiento y variaciones en el proceso.
+
+
 
 Una de las principales modificaciones se realizó en la etapa de pesaje y moldeo, mediante la incorporación de maquinaria que favorece la continuidad de la producción. Adicionalmente, se contempla el uso de una chequeadora para verificar el peso de los productos y reducir las pérdidas ocasionadas por sobrepesos, contribuyendo también a mantener una mayor uniformidad en el producto terminado.
 
