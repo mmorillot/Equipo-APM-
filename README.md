@@ -37,14 +37,14 @@ Una empresa del sector lácteo necesita modernizar su planta para mejorar la int
 
 ## 📂 Estado del Proyecto
 
-| Carpeta | Contenido | Estado |
-|---|---|---|
-| `00 Pagina Web` | Estructura y desglose de la página | 🟡 En desarrollo |
-| `01 TDI` | ISA-95, ISA-88, recetas, instrumentación | 🟡 En desarrollo |
-| `02 Gestion Produccion` | VSM, KPIs, simulación | 🟡 En desarrollo |
-| `03 Planeación` | EDT, cronograma, presupuesto | 🟡 En desarrollo |
-| `04 Layout y Diagramas` | Layout, diagramas de proceso | 🟡 En desarrollo |
-| `05 Recetas` | Recetas Q1-Q3, Y1-Y3, L1-L3 | 🟡 En desarrollo |
+| Carpeta | Contenido |
+|---|---|
+| `00 Pagina Web` | Estructura y desglose de la página |
+| `01 TDI` | ISA-95, ISA-88, recetas, instrumentación | 
+| `02 Gestion Produccion` | VSM, KPIs, simulación | 
+| `03 Planeación` | EDT, cronograma, presupuesto | 
+| `04 Layout y Diagramas` | Layout, diagramas de proceso | 
+| `05 Recetas` | Recetas Q1-Q3, Y1-Y3, L1-L3 |
 
 ---
 
